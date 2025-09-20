@@ -1,4 +1,6 @@
 model/modelo_ocupacao.pkl
+model/colunas_modelo.pkl
+resultados/resultados_ocupacao_modelo.pkl
 *.pkl
 .token.txt
 venv/

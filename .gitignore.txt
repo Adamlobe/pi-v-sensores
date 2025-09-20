@@ -1,4 +1,0 @@
-venv/
-.venv/
-env/
-.token.txt

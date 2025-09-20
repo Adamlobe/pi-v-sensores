@@ -1,1 +1,7 @@
 model/modelo_ocupacao.pkl
+*.pkl
+.token.txt
+venv/
+.venv/
+env/
+.token.txt
